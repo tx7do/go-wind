@@ -6,6 +6,9 @@
 
 **English** | [中文](./README.md) | [日本語](./README_ja.md)
 
+
+[![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind?style=flat-square)](https://github.com/tx7do/go-wind/commits/main)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
 </div>
 
 ---
