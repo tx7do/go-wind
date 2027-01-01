@@ -4,11 +4,15 @@
 
 # Go Wind
 
-[English](./README_en.md) | [中文](./README.md) | **日本語**
+**オールインワンではなく積み木の箱：組み合わせ自由の Go マイクロサービスフレームワーク——プロトコルとライフサイクルの骨組みだけを定義**
 
-
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go)](https://go.dev/)
 [![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind?style=flat-square)](https://github.com/tx7do/go-wind/commits/main)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
+
+[English](./README_en.md) | [中文](./README.md) | **日本語**
+
 </div>
 
 ---

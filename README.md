@@ -4,11 +4,15 @@
 
 # Go Wind
 
-[English](./README_en.md) | **中文** | [日本語](./README_ja.md)
+**不是全家桶，而是积木盒：可自由拼装的 Go 微服务框架——只定义协议与生命周期骨架，其余按需组装**
 
-
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go)](https://go.dev/)
 [![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind?style=flat-square)](https://github.com/tx7do/go-wind/commits/main)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
+
+[English](./README_en.md) | **中文** | [日本語](./README_ja.md)
+
 </div>
 
 ---

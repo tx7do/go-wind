@@ -4,11 +4,15 @@
 
 # Go Wind
 
-**English** | [中文](./README.md) | [日本語](./README_ja.md)
+**A box of building blocks, not a bundled framework: the composable Go microservice framework — protocols & lifecycle only, assemble the rest**
 
-
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?logo=go)](https://go.dev/)
 [![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind?style=flat-square)](https://github.com/tx7do/go-wind/commits/main)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
+
+**English** | [中文](./README.md) | [日本語](./README_ja.md)
+
 </div>
 
 ---
